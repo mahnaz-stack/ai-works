@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robot Landig Page</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" >
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <nav class="navbar">
+            <a href="javascript:void(0)" class="logo">AI Delta<span>+</span></a>
+            <ul class="menu-links">
+                <span id="close-menu-btn" class="material-icons">close</span>
+                <li><a href="javascript:void(0)" style="--i:1" class="home">Home</a></li>
+                <li><a href="javascript:void(0)" style="--i:2" class="services">Services</a></li>
+                <li><a href="javascript:void(0)" style="--i:3" class="gallery">Gallery</a></li>
+                <li><a href="javascript:void(0)" style="--i:4" class="faq">FAQ</a></li>
+                <li><a href="javascript:void(0)" style="--i:5" class="about">About</a></li>
+                <li><a href="javascript:void(0)" style="--i:6" class="contact">Contact</a></li>
+            </ul>
+            <span id="hamburger-btn" class="material-icons">menu</span>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="content">
+                <div>
+                    <h1>Building <br>with <span>AI</span></h1>
+                    <p>AI applies sophisticated models and large-scale data to replicate 
+                    human cognition, allowing machines to analyze, predict, and optimize 
+                    processes, transforming industries and enhancing everyday experiences.</p>
+                    <button>GET STARTED</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services-section" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-cards">
+                <div class="service-card">
+                   <i class="material-icons">support_agent</i>
+                   <h3>AI Consulting</h3>
+                   <p>Expert guidance on implementing AI solutions tailored to your business.</p>
+                </div>
+                <div class="service-card">
+                   <i class="material-icons">insights</i>
+                   <h3>Machine Learning Models</h3>
+                   <p>Develop and deploy ML models to automate processes and gain insights.</p>
+                </div>
+                <div class="service-card">
+                    <i class="material-icons">analytics</i>
+                    <h3>Data Analysis</h3>
+                    <p>Analyze complex datasets to extract meaningful patterns and trends.</p>
+                </div>
+                <div class="service-card">
+                    <i class="material-icons">precision_manufacturing</i>
+                    <h3>Automation Tools</h3>
+                    <p>Build AI-driven tools to enhance efficiency and productivity.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="swiper-section">
+        <div class="container">
+            <h2 class="text-center">AI Technologies Gallery</h2>
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide" data-index="0">
+                        <img src="./images/algorithm.jpg" alt="algorithems">   
+                    </div>
+                    <div class="swiper-slide" data-index="1">
+                        <img src="./images/generative-ai.jpg" alt="generative">          
+                    </div>
+                    <div class="swiper-slide" data-index="2">                      
+                        <img src="./images/machine-learning.jpg" alt="machine">
+                    </div>
+                    <div class="swiper-slide" data-index="3">
+                        <img src="./images/robot0.jpg" alt="robot">
+                    </div>
+                    <div class="swiper-slide" data-index="4">
+                        <img src="./images/Neural-Networks.jpg" alt="neural">
+                    </div>
+                    <div class="swiper-slide" data-index="5">
+                        <img src="./images/predictive-analysis.jpg" alt="predictive">
+                    </div>
+                    <div class="swiper-slide" data-index="6">
+                        <img src="./images/robotic.jpg" alt="robotic">
+                    </div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+   
+        <div class="descriptions-container">
+            <div class="description active" data-index="0">
+                <div class="desc-title">Generative Algorithms</div>
+                <div class="desc-text">Create new content by learning patterns from existing data.Used in art, design, and creative tasks.</div>
+            </div>
+            <div class="description" data-index="1">
+                <div class="desc-title">Generative AI</div>
+                <div class="desc-text">Produces realistic images, text, and videos from simple input.</div>
+            </div>
+            <div class="description" data-index="2">
+                <div class="desc-title">Machine Learning</div>
+                <div class="desc-text">Machines learn from data to improve tasks automatically.</div>
+            </div>            
+            <div class="description" data-index="4">
+                <div class="desc-title">Robots</div>
+                <div class="desc-text">Combine AI and hardware to perform tasks automatically.Used in industries and daily life.</div>
+            </div>
+            <div class="description" data-index="3">
+                <div class="desc-title">Neural Networks</div>
+                <div class="desc-text">Mimic the brain with layers of nodes.Recognize patterns and make predictions.</div>
+            </div>
+            <div class="description" data-index="5">
+                <div class="desc-title">Predictive Analytics</div>
+                <div class="desc-text">AI analyzes data to forecast trends and outcomes.Useful for businesses and technologies.</div>
+            </div>
+            <div class="description" data-index="6">
+                <div class="desc-title">Robotics</div>
+                <div class="desc-text">AI enables robots to act smartly and work independently.</div>
+            </div>
+        </div>
+    </section>
+
+  
+   <section class="about-section" id="about">
+        <div class="container about-content">
+            <div class="about-text">
+                <h2>About Us</h2>
+                <p>
+                We specialize in delivering advanced AI-driven solutions, including
+                automation tools, machine learning models, and intelligent data analysis.
+                Our mission is to help businesses evolve by integrating modern,
+                reliable, and scalable AI technologies.
+                </p>
+            </div>
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=800&q=80" alt="AI illustration">
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="why-us-section">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us?</h2>
+            <div class="why-us-cards">
+                <div class="why-card">
+                    <i class="material-icons">bolt</i>
+                    <h3>Fast Performance</h3>
+                    <p>High-performance AI tools optimized for speed and efficiency.</p>
+                </div>
+
+                <div class="why-card">
+                    <i class="material-icons">verified_user</i>
+                    <h3>Reliable Systems</h3>
+                    <p>Trusted solutions designed to ensure accuracy and safety.</p>
+                </div>
+
+                <div class="why-card">
+                    <i class="material-icons">support</i>
+                    <h3>Expert Support</h3>
+                    <p>Professional guidance and dedicated assistance for your projects.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="cta-section" id="contact">
+        <div class="cta-box">
+            <h2>Ready to Transform Your Business?</h2>
+            <p>Contact us today and let's build something intelligent together.</p>
+            <a href="#services" class="cta-btn">Get Started</a>
+        </div>
+    </section>
+ 
+    <section class="faq-section">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">What is AI Delta?</div>
+                    <div class="faq-answer">AI Delta provides cutting-edge AI consulting and technology solutions for businesses.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Which services do you offer?</div>
+                    <div class="faq-answer">We offer AI consulting, machine learning models, data analysis, and automation tools.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">How can I get started?</div>
+                    <div class="faq-answer">Simply contact us via our website form and our team will guide you step by step.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Is AI suitable for small businesses?</div>
+                    <div class="faq-answer">Absolutely! AI solutions can be scaled to fit businesses of any size efficiently.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Do you offer support after implementation?</div>
+                    <div class="faq-answer">Yes, we provide ongoing support, training, and optimization services for all AI solutions.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-logo">
+                <h2>AI Vision</h2>
+                <p>Smart solutions powered by next-gen AI.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Navigation</h3>
+                <a href="#home">Home</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#about">About</a>
+                <a href="#faq">FAQ</a>
+            </div>
+
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="javascript:void(0)"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="javascript:void(0)"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="javascript:void(0)"><i class="fa-brands fa-github"></i></a>
+                    <a href="javascript:void(0)"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2025 AI Vision — All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
